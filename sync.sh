@@ -73,7 +73,7 @@ save() {
       rsync -a --delete "$e" "$ROOT/pi/skills/$n"
     fi
   done
-  sort -o "$ROOT/pi/skills.txt" "$ROOT/pi/skills.txt"
+  sort -u -o "$ROOT/pi/skills.txt" "$ROOT/pi/skills.txt"
 
   mkdir -p "$ROOT/library/skills"
   [ -d "$LIB/skills" ] && rsync -a --delete "$LIB/skills/" "$ROOT/library/skills/"
@@ -160,7 +160,10 @@ hosts() {
 }
 
 push() {
-  local mode="${1:-full}"
+  local mode="${1:-full}" lock="$ROOT/.lock.d"
+  # two sessions ending at once must not interleave writes into the same repo
+  mkdir "$lock" 2>/dev/null || { say "== another sync is already running"; return 0; }
+  trap 'rmdir "$lock" 2>/dev/null || true' EXIT
   save
   cd "$ROOT"
   git add -A

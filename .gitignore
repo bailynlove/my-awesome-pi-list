@@ -11,3 +11,4 @@ pi/web-search.json
 pi/trust.json
 pi/mcp-cache.json
 pi/mcp-onboarding.json
+.lock.d
