@@ -177,9 +177,10 @@ push() {
   else
     git commit -q -m "sync $(date -u +%FT%TZ)"
     say "== committed $(git rev-parse --short HEAD)"
-    git push -q origin main
-    say "== pushed to origin/main"
   fi
+  # also covers an earlier commit that never made it to origin
+  git push -q origin main
+  say "== pushed to origin/main"
 
   while IFS= read -r h; do
     say "== $h"
