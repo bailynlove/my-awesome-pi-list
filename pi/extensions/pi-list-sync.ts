@@ -18,12 +18,14 @@ import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 export default function (pi: ExtensionAPI) {
 	const root = process.env.PI_LIST_ROOT ?? join(homedir(), "my-awesome-pi-list");
 	const script = join(root, "sync.sh");
+	const log = join(homedir(), ".pi-sync.log");
 
 	pi.on("session_shutdown", () => {
 		if (!existsSync(join(root, ".hook"))) return;
 		if (!existsSync(script)) return;
 		try {
-			spawn("bash", [script, "push-if-changed"], {
+			// $0 = script, $1 = log; detached so pi exits whenever it wants
+			spawn("bash", ["-c", 'exec bash "$0" push-if-changed >>"$1" 2>&1', script, log], {
 				detached: true,
 				stdio: "ignore",
 			}).unref();
