@@ -6,6 +6,7 @@
 #   ./sync.sh push            save + commit + git push + ship to every host in hosts.txt + apply there
 #   ./sync.sh push-if-changed same, but exits early when nothing changed (hook uses this)
 #   ./sync.sh apply           repo -> this machine's ~/.pi/agent and ~/.agents
+#   ./sync.sh pull            git pull + apply (other machines' changes land here)
 #   ./sync.sh hook            allow pi's session-end hook to run push-if-changed here
 #   ./sync.sh auto            backstop: schedule a full push hourly (launchd / cron)
 #   ./sync.sh bootstrap       install node+pi if missing, then apply (fresh server)
@@ -193,6 +194,12 @@ push() {
   done < <(hosts)
 }
 
+pull() {
+  say "== pull: origin -> $ROOT"
+  git -C "$ROOT" pull -q --ff-only || die "pull failed (local commits? run ./sync.sh push first)"
+  apply
+}
+
 auto() {
   case "$(uname -s)" in
     Darwin)
@@ -256,6 +263,7 @@ bootstrap() {
 case "${1:-}" in
   save)            save ;;
   apply)           apply ;;
+  pull)            pull ;;
   push)            push full ;;
   push-if-changed) push changed ;;
   hook)            : >"$ROOT/.hook"; say "== session-end hook armed on this machine" ;;

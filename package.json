@@ -1,0 +1,16 @@
+{
+  "name": "pi-list-sync",
+  "version": "0.1.0",
+  "description": "Keep your pi tool list and skill list identical on every machine through one git repo: push on session end, apply on the others.",
+  "keywords": ["pi-package", "pi-extension", "sync", "dotfiles", "skills"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bailynlove/my-awesome-pi-list.git"
+  },
+  "homepage": "https://github.com/bailynlove/my-awesome-pi-list",
+  "pi": {
+    "extensions": ["./pi/extensions/pi-list-sync.ts"]
+  },
+  "files": ["pi/extensions/pi-list-sync.ts", "sync.sh", "brief.py", "hosts.example.txt", "README.md"]
+}

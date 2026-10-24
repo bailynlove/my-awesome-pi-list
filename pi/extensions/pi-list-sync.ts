@@ -5,8 +5,12 @@
  * never blocks. That script exits immediately when nothing changed, so the
  * cost of a no-op session is one local rsync and one `git ls-remote`.
  *
- * Only armed on the machine that ran `sync.sh hook` (the .hook marker).
- * Every other machine receives this file but stays silent.
+ * Config (env, both optional):
+ *   PI_LIST_ROOT  checkout of your list repo   default ~/my-awesome-pi-list
+ *   PI_LIST_REPO  git URL to clone it from, if the checkout is missing
+ *
+ * Only armed on the machine that ran `sync.sh hook` (the .hook marker), so a
+ * fleet that installs this package stays silent everywhere else.
  */
 
 import { spawn } from "node:child_process";
@@ -17,15 +21,25 @@ import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 
 export default function (pi: ExtensionAPI) {
 	const root = process.env.PI_LIST_ROOT ?? join(homedir(), "my-awesome-pi-list");
-	const script = join(root, "sync.sh");
+	const repo = process.env.PI_LIST_REPO ?? "";
 	const log = join(homedir(), ".pi-sync.log");
+	const present = existsSync(join(root, "sync.sh"));
+
+	if (present && !existsSync(join(root, ".hook"))) return;
+	if (!present && !repo) return;
+
+	const body = `{
+  if [ ! -f "$0/sync.sh" ]; then
+    git clone -q --depth 1 "$1" "$0" || exit 0
+  fi
+  [ -f "$0/.hook" ] || exit 0
+  exec bash "$0/sync.sh" push-if-changed
+} >>"$2" 2>&1`;
 
 	pi.on("session_shutdown", () => {
-		if (!existsSync(join(root, ".hook"))) return;
-		if (!existsSync(script)) return;
 		try {
-			// $0 = script, $1 = log; detached so pi exits whenever it wants
-			spawn("bash", ["-c", 'exec bash "$0" push-if-changed >>"$1" 2>&1', script, log], {
+			// $0 = root, $1 = repo url, $2 = log; detached so pi exits whenever it wants
+			spawn("bash", ["-c", body, root, repo, log], {
 				detached: true,
 				stdio: "ignore",
 			}).unref();
