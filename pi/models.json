@@ -1,0 +1,36 @@
+{
+  "providers": {
+    "ollama": {
+      "baseUrl": "http://127.0.0.1:8000/v1",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "RavenX-CyberAgent-Qwen3.6-35B-A3B-Opus-4.7-OpenMythos-Pentester-BugHunter-RATH-mlx-4bit-mtp-msq"
+        },
+        {
+          "id": "Qwen3.6-35B-A3B-OptiQ-4bit"
+        },
+        {
+          "id": "Qwen3.6-27B-Claude-Deckard-qx64-hi-mlx"
+        },
+        {
+          "id": "Qwen3.8-27B-oQ4e-mtp",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "Qwen3.8-27B-oQ8e-mtp",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "mlx-community--Qwen3.5-9B-MLX-4bit"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.DS_Store
+*.log
+# per-machine, never tracked
+hosts.txt
+.hook
+# credentials are never tracked
+pi/extensions/otty-integration.ts
+pi/auth.json
+pi/models-store.json
+pi/web-search.json
+pi/trust.json
+pi/mcp-cache.json
+pi/mcp-onboarding.json

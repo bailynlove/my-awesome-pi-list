@@ -1,0 +1,27 @@
+{
+  "lastChangelogVersion": "1.4.0",
+  "theme": "light",
+  "defaultProvider": "opencode-go",
+  "defaultModel": "deepseek-v4.1-flash",
+  "defaultThinkingLevel": "medium",
+  "packages": [
+    "npm:pi-copy-all",
+    "npm:pi-subagents",
+    "npm:pi-web-access",
+    "npm:@heyhuynhgiabuu/pi-diff",
+    "npm:@narumitw/pi-firecrawl",
+    "npm:@ian-pascoe/pi-tps-tracker",
+    "npm:pi-copy-message",
+    "npm:pi-markdown-preview",
+    "npm:@narumitw/pi-goal",
+    "npm:billion-context",
+    "git:github.com/DietrichGebert/ponytail",
+    "npm:@narumitw/pi-btw"
+  ],
+  "extensions": [
+    "-builtin:mcp"
+  ],
+  "defaultTools": [
+    "+codemode"
+  ]
+}
