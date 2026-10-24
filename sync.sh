@@ -78,6 +78,14 @@ save() {
   [ -d "$LIB/skills" ] && rsync -a --delete "$LIB/skills/" "$ROOT/library/skills/"
 
   say "   skills exposed: $(wc -l <"$ROOT/pi/skills.txt" | tr -d ' ')   library: $(ls "$ROOT/library/skills" | wc -l | tr -d ' ')"
+
+  # uninstalled skills and tools: drop the repo copies too, so the commit is a deletion
+  for d in "$ROOT"/pi/skills/*; do
+    [ -e "$d" ] || continue
+    grep -qxF "$(basename "$d")" "$ROOT/pi/skills.txt" || rm -rf "$d"
+  done
+
+  [ -f "$ROOT/brief.py" ] && python3 "$ROOT/brief.py" "$ROOT" && say "   brief refreshed"
 }
 
 apply() {
