@@ -57,11 +57,11 @@ save() {
   say "== save: $PI -> $ROOT"
   mkdir -p "$ROOT/pi/skills" "$ROOT/library"
   for f in settings.json mcp.json; do
-    [ -f "$PI/$f" ] && cp "$PI/$f" "$ROOT/pi/$f"
+    [ -f "$PI/$f" ] && cp "$PI/$f" "$ROOT/pi/$f" || true
   done
-  [ -f "$PI/models.json" ] && redact <"$PI/models.json" >"$ROOT/pi/models.json"
+  [ -f "$PI/models.json" ] && redact <"$PI/models.json" >"$ROOT/pi/models.json" || true
   mkdir -p "$ROOT/pi/extensions"
-  [ -d "$PI/extensions" ] && rsync -a --delete --exclude otty-integration.ts "$PI/extensions/" "$ROOT/pi/extensions/"
+  [ -d "$PI/extensions" ] && rsync -a --delete --exclude otty-integration.ts "$PI/extensions/" "$ROOT/pi/extensions/" || true
 
   : >"$ROOT/pi/skills.txt"
   for e in "$PI"/skills/*; do
@@ -76,7 +76,7 @@ save() {
   sort -u -o "$ROOT/pi/skills.txt" "$ROOT/pi/skills.txt"
 
   mkdir -p "$ROOT/library/skills"
-  [ -d "$LIB/skills" ] && rsync -a --delete "$LIB/skills/" "$ROOT/library/skills/"
+  [ -d "$LIB/skills" ] && rsync -a --delete "$LIB/skills/" "$ROOT/library/skills/" || true
 
   say "   skills exposed: $(wc -l <"$ROOT/pi/skills.txt" | tr -d ' ')   library: $(ls "$ROOT/library/skills" | wc -l | tr -d ' ')"
 
@@ -86,7 +86,9 @@ save() {
     grep -qxF "$(basename "$d")" "$ROOT/pi/skills.txt" || rm -rf "$d"
   done
 
-  [ -f "$ROOT/brief.py" ] && python3 "$ROOT/brief.py" "$ROOT" && say "   brief refreshed"
+  if [ -f "$ROOT/brief.py" ]; then
+    python3 "$ROOT/brief.py" "$ROOT" && say "   brief refreshed"
+  fi
 }
 
 apply() {
@@ -94,9 +96,9 @@ apply() {
   mkdir -p "$PI" "$LIB/skills"
 
   for f in settings.json; do
-    [ -f "$ROOT/pi/$f" ] && cp "$ROOT/pi/$f" "$PI/$f"
+    [ -f "$ROOT/pi/$f" ] && cp "$ROOT/pi/$f" "$PI/$f" || true
   done
-  [ -d "$ROOT/pi/extensions" ] && copy_dir "$ROOT/pi/extensions" "$PI/extensions"
+  [ -d "$ROOT/pi/extensions" ] && copy_dir "$ROOT/pi/extensions" "$PI/extensions" || true
 
   if [ -f "$ROOT/pi/mcp.json" ]; then
     python3 - "$ROOT/pi/mcp.json" "$PI/mcp.json" <<'PY'
@@ -140,10 +142,10 @@ PY
     esac
   done
   while IFS= read -r n; do
-    [ -n "$n" ] && ln -sfn "$LIB/skills/$n" "$PI/skills/$n"
+    [ -n "$n" ] && ln -sfn "$LIB/skills/$n" "$PI/skills/$n" || true
   done <"$ROOT/pi/skills.txt"
   for d in "$ROOT"/pi/skills/*; do
-    [ -e "$d" ] && copy_dir "$d" "$PI/skills/$(basename "$d")"
+    [ -e "$d" ] && copy_dir "$d" "$PI/skills/$(basename "$d")" || true
   done
 
   if command -v pi >/dev/null 2>&1; then
@@ -162,8 +164,12 @@ hosts() {
 push() {
   local mode="${1:-full}" lock="$ROOT/.lock.d"
   # two sessions ending at once must not interleave writes into the same repo
+  # a lock older than 10 min is from a killed run, not a live one
+  if [ -d "$lock" ] && [ -n "$(find "$lock" -maxdepth 0 -mmin +10 2>/dev/null)" ]; then
+    rm -rf "$lock"
+  fi
   mkdir "$lock" 2>/dev/null || { say "== another sync is already running"; return 0; }
-  trap 'rmdir "$lock" 2>/dev/null || true' EXIT
+  trap "rmdir '$lock' 2>/dev/null || true" EXIT
   save
   cd "$ROOT"
   git add -A
