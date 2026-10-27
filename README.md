@@ -10,17 +10,16 @@ which skills are exposed, and the skill library behind them. Mirrored to my serv
 | `pi/settings.json` | packages, extensions, default tools — the tool list |
 | `pi/mcp.json` | MCP servers |
 | `pi/models.json` | provider/model list, **apiKey stripped** |
-| `pi/AGENTS.md` | global instructions |
 | `pi/extensions/` | local extensions, including `pi-list-sync.ts` (the hook, also published as the `pi-list-sync` package) |
 | `pi/skills.txt` | which skills `~/.pi/agent/skills` exposes (name only, they are symlinks) |
 | `pi/skills/` | skills that live only under `~/.pi/agent/skills` |
 | `library/skills/` | the real skill library, mirrored from `~/.agents/skills` |
 | `hosts.example.txt` | template for `hosts.txt` |
 
-Not tracked, on purpose: `hosts.txt` (your aliases), `.hook` (which machine runs the hook),
+Never synced, on purpose: `AGENTS.md` (per-machine instructions, left alone), `hosts.txt` (your aliases), `.hook` (which machine runs the hook),
 `auth.json`, `models-store.json`, `web-search.json`, `mcp-cache.json`, `trust.json`,
 sessions, npm caches. `push` also refuses to commit if a credential-looking string appears
-in the staged `pi/` config.
+in the staged config.
 
 ## use
 

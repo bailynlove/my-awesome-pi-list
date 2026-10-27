@@ -16,7 +16,8 @@
     "npm:@narumitw/pi-goal",
     "npm:billion-context",
     "git:github.com/DietrichGebert/ponytail",
-    "npm:@narumitw/pi-btw"
+    "npm:@narumitw/pi-btw",
+    "npm:pi-code-copy"
   ],
   "extensions": [
     "-builtin:mcp"

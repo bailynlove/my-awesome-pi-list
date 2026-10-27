@@ -56,7 +56,7 @@ print()
 save() {
   say "== save: $PI -> $ROOT"
   mkdir -p "$ROOT/pi/skills" "$ROOT/library"
-  for f in settings.json mcp.json AGENTS.md; do
+  for f in settings.json mcp.json; do
     [ -f "$PI/$f" ] && cp "$PI/$f" "$ROOT/pi/$f"
   done
   [ -f "$PI/models.json" ] && redact <"$PI/models.json" >"$ROOT/pi/models.json"
@@ -93,7 +93,7 @@ apply() {
   say "== apply: repo -> $PI"
   mkdir -p "$PI" "$LIB/skills"
 
-  for f in settings.json AGENTS.md; do
+  for f in settings.json; do
     [ -f "$ROOT/pi/$f" ] && cp "$ROOT/pi/$f" "$PI/$f"
   done
   [ -d "$ROOT/pi/extensions" ] && copy_dir "$ROOT/pi/extensions" "$PI/extensions"
