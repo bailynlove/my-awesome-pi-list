@@ -25,5 +25,8 @@
   ],
   "defaultTools": [
     "+codemode"
-  ]
+  ],
+  "modelThinkingLevels": {
+    "opencode-go/deepseek-v4.1-flash": "max"
+  }
 }
