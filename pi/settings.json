@@ -17,7 +17,8 @@
     "npm:billion-context",
     "git:github.com/DietrichGebert/ponytail",
     "npm:@narumitw/pi-btw",
-    "npm:pi-code-copy"
+    "npm:pi-code-copy",
+    "npm:@moguw/pi-session-migrate"
   ],
   "extensions": [
     "-builtin:mcp"
