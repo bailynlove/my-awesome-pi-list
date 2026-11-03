@@ -28,7 +28,9 @@
   ],
   "modelThinkingLevels": {
     "opencode-go/deepseek-v4.1-flash": "max",
-    "opencode-go/gemini-4-argon": "high"
+    "opencode-go/gemini-4-argon": "high",
+    "openai-codex/gpt-6.1-terra": "high",
+    "openai-codex/gpt-6.1-sol": "high"
   },
   "defaultProjectTrust": "always",
   "extensionChangelogVersions": {
