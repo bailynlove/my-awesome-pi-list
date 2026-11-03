@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.5.0",
   "theme": "light",
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4.1-flash",
@@ -30,5 +30,10 @@
     "opencode-go/deepseek-v4.1-flash": "max",
     "opencode-go/gemini-4-argon": "high"
   },
-  "defaultProjectTrust": "always"
+  "defaultProjectTrust": "always",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.84.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.46.0",
+    "{\"source\":\"npm:pi-copy-message\",\"scope\":\"user\"}": "4.0.0"
+  }
 }
