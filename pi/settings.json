@@ -34,6 +34,6 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.84.0",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.46.0",
-    "{\"source\":\"npm:pi-copy-message\",\"scope\":\"user\"}": "4.0.0"
+    "{\"source\":\"npm:pi-copy-message\",\"scope\":\"user\"}": "4.0.10"
   }
 }
