@@ -37,7 +37,9 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.84.0",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.46.0",
-    "{\"source\":\"npm:pi-copy-message\",\"scope\":\"user\"}": "4.0.10",
-    "{\"source\":\"npm:pi-tidy\",\"scope\":\"user\"}": "0.7.3"
+    "{\"source\":\"npm:pi-copy-message\",\"scope\":\"user\"}": "4.0.12",
+    "{\"source\":\"npm:pi-tidy\",\"scope\":\"user\"}": "0.8.0",
+    "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.54.15",
+    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.63.4"
   }
 }
