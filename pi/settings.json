@@ -19,7 +19,8 @@
     "npm:@narumitw/pi-btw",
     "npm:pi-code-copy",
     "npm:@moguw/pi-session-migrate",
-    "npm:pi-tidy"
+    "npm:pi-tidy",
+    "npm:pi-sessions"
   ],
   "extensions": [
     "-builtin:mcp"
