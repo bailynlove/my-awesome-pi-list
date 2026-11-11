@@ -20,7 +20,8 @@
     "npm:pi-code-copy",
     "npm:@moguw/pi-session-migrate",
     "npm:pi-tidy",
-    "npm:pi-sessions"
+    "npm:pi-sessions",
+    "npm:@narumitw/pi-usage"
   ],
   "extensions": [
     "-builtin:mcp"
