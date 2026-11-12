@@ -41,9 +41,10 @@
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
     "{\"source\":\"npm:pi-copy-message\",\"scope\":\"user\"}": "4.0.12",
     "{\"source\":\"npm:pi-tidy\",\"scope\":\"user\"}": "0.9.5",
-    "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.0",
-    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.63.7",
-    "{\"source\":\"npm:pi-sessions\",\"scope\":\"user\"}": "0.23.0"
+    "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.1",
+    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.63.8",
+    "{\"source\":\"npm:pi-sessions\",\"scope\":\"user\"}": "0.23.0",
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.69.3"
   },
   "sessions": {
     "autoTitle": {
