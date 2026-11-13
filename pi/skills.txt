@@ -3,11 +3,14 @@ arena
 ask-matt
 automate-me
 batch-grill-me
+benchmark-checklist
 blast-radius
 bro
 claude-handoff
 code-review
 codebase-design
+correct
+create-formal-verification-skill
 create-verification-skill
 design-an-interface
 diagnosing-bugs
@@ -23,7 +26,10 @@ how
 humanizer
 implement
 improve-codebase-architecture
+in-your-own-words
 interrogate
+ketchup
+ketchup-video
 lark-approval
 lark-apps
 lark-attendance
@@ -52,11 +58,13 @@ lark-wiki
 lark-workflow-meeting-summary
 lark-workflow-standup-report
 loop-me
+maintain-formal-verification-skill
 maintain-verification-skill
 make-bot-ui
 migrate-to-shoehorn
 no-comments
 obsidian-vault
+poteto-help
 poteto-mode
 principle-attack-the-premise
 principle-boundary-discipline
@@ -64,6 +72,7 @@ principle-build-the-lever
 principle-encode-lessons-in-structure
 principle-exhaust-the-design-space
 principle-experience-first
+principle-explain-the-number
 principle-fix-root-causes
 principle-foundational-thinking
 principle-guard-the-context-window
@@ -93,7 +102,9 @@ setup-matt-pocock-skills
 setup-pre-commit
 setup-pstack
 setup-ts-deep-modules
+sharpen
 show-me-your-work
+statechart
 swarm
 tdd
 teach
