@@ -1,8 +1,8 @@
 {
   "lastChangelogVersion": "1.5.2",
   "theme": "light",
-  "defaultProvider": "opencode-go",
-  "defaultModel": "deepseek-v4.1-flash",
+  "defaultProvider": "aliyun-maas",
+  "defaultModel": "kimi-k3.1-pro",
   "defaultThinkingLevel": "medium",
   "packages": [
     "npm:pi-copy-all",
@@ -33,7 +33,8 @@
     "opencode-go/deepseek-v4.1-flash": "max",
     "opencode-go/gemini-4-argon": "high",
     "openai-codex/gpt-6.1-terra": "high",
-    "openai-codex/gpt-6.1-sol": "high"
+    "openai-codex/gpt-6.1-sol": "high",
+    "aliyun-maas/kimi-k3.1-pro": "max"
   },
   "defaultProjectTrust": "always",
   "extensionChangelogVersions": {
