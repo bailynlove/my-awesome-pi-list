@@ -138,19 +138,8 @@
           }
         },
         {
-          "id": "kimi/kimi-k3.1-pro",
+          "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
-          "contextWindow": 262144,
-          "maxTokens": 16384,
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "xhigh": "xhigh",
-            "max": "max"
-          }
-        },
-        {
-          "id": "kimi/kimi-k3.1-pro-highspeed",
-          "name": "Kimi K3.1 Pro Highspeed",
           "contextWindow": 262144,
           "maxTokens": 16384,
           "reasoning": true,
