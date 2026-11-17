@@ -1,5 +1,19 @@
 {
   "providers": {
+    "qwen-eval": {
+      "baseUrl": "https://qweneval.aliyuncs.com/v1",
+      "api": "openai-completions",
+      "compat": {
+        "supportsDeveloperRole": false,
+        "supportsStore": false
+      },
+      "models": [
+        {
+          "id": "qwen-latest-series-invite-1102",
+          "name": "Qwen4-Max-Preview"
+        }
+      ]
+    },
     "ollama": {
       "baseUrl": "http://127.0.0.1:8000/v1",
       "api": "openai-completions",
