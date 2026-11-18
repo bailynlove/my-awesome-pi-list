@@ -34,18 +34,20 @@
     "opencode-go/gemini-4-argon": "high",
     "openai-codex/gpt-6.1-terra": "high",
     "openai-codex/gpt-6.1-sol": "high",
-    "aliyun-maas/kimi-k3.1-pro": "max"
+    "aliyun-maas/kimi-k3.1-pro": "max",
+    "aliyun-maas/deepseek-v4.1-flash-1017": "max"
   },
   "defaultProjectTrust": "always",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.88.0",
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
-    "{\"source\":\"npm:pi-copy-message\",\"scope\":\"user\"}": "4.0.13",
-    "{\"source\":\"npm:pi-tidy\",\"scope\":\"user\"}": "0.9.6",
-    "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.2",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.88.1",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-copy-message\",\"scope\":\"user\"}": "4.0.14",
+    "{\"source\":\"npm:pi-tidy\",\"scope\":\"user\"}": "0.9.8",
+    "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.3",
     "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.63.8",
-    "{\"source\":\"npm:pi-sessions\",\"scope\":\"user\"}": "0.23.1",
-    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.69.3"
+    "{\"source\":\"npm:pi-sessions\",\"scope\":\"user\"}": "0.23.3",
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.69.3",
+    "{\"source\":\"npm:@narumitw/pi-firecrawl\",\"scope\":\"user\"}": "0.51.1"
   },
   "sessions": {
     "autoTitle": {
