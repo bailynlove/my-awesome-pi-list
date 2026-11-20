@@ -2,7 +2,7 @@
   "lastChangelogVersion": "1.5.2",
   "theme": "light",
   "defaultProvider": "aliyun-maas",
-  "defaultModel": "kimi-k3.1-pro",
+  "defaultModel": "deepseek-v4.1-flash-1017",
   "defaultThinkingLevel": "medium",
   "packages": [
     "npm:pi-copy-all",
