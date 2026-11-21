@@ -4,6 +4,18 @@
       "type": "stdio",
       "command": "/Applications/KimiCU.app/Contents/MacOS/kimi-cu",
       "args": ["mcp", "-s", "user"]
+    },
+    "rea": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "rea-agents@6.7.0",
+        "mcp"
+      ],
+      "env": {
+        "HOPPER_LAUNCHER_PATH": "/Applications/Hopper Disassembler v4.app/Contents/MacOS/hopper"
+      }
     }
   }
 }
