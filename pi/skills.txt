@@ -2,7 +2,6 @@ architect
 arena
 ask-matt
 automate-me
-batch-grill-me
 benchmark-checklist
 blast-radius
 bro
@@ -13,10 +12,8 @@ codebase-design
 correct
 create-formal-verification-skill
 create-verification-skill
-design-an-interface
 diagnosing-bugs
 domain-modeling
-edit-article
 figure-it-out
 git-guardrails-claude-code
 grill-me
@@ -65,7 +62,6 @@ maintain-verification-skill
 make-bot-ui
 migrate-to-shoehorn
 no-comments
-obsidian-vault
 poteto-help
 poteto-mode
 pr
@@ -94,12 +90,9 @@ principle-subtract-before-you-add
 principle-test-behavior-not-implementation
 principle-type-system-discipline
 prototype
-qa
 recall
 reflect
-request-refactor-plan
 research
-resolving-merge-conflicts
 retro
 scaffold-exercises
 setup-matt-pocock-skills
@@ -119,7 +112,6 @@ to-spec
 to-tickets
 triage
 typescript-best-practices
-ubiquitous-language
 unslop
 wait-what
 wayfinder
@@ -128,5 +120,4 @@ wizard
 writing-beats
 writing-for-agents
 writing-fragments
-writing-great-skills
 writing-shape

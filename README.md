@@ -87,7 +87,7 @@ ssh server-name 'cd ~/.pi-list && bash sync.sh bootstrap'
 ## Skills brief
 
 <details>
-<summary><b>Skills brief</b> — 132 skills, one line each</summary>
+<summary><b>Skills brief</b> — 123 skills, one line each</summary>
 
 | Skill | What it does |
 | --- | --- |
@@ -95,7 +95,6 @@ ssh server-name 'cd ~/.pi-list && bash sync.sh bootstrap'
 | `arena` | Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a… |
 | `ask-matt` | Ask which skill or flow fits your situation. A router over the skills in this repo. |
 | `automate-me` | Use for \"automate me\", \"create/update/refresh my -mode skill\", \"turn/capture my preferences or working style into a skill\", or wanting agents to follow how the user works. Drafts or… |
-| `batch-grill-me` | A relentless interview that asks every frontier question at once, round by round. |
 | `benchmark-checklist` | Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a… |
 | `blast-radius` | Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast… |
 | `bro` | Restate the last message in plain human language, with no jargon. |
@@ -106,10 +105,8 @@ ssh server-name 'cd ~/.pi-list && bash sync.sh bootstrap'
 | `correct` | Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs… |
 | `create-formal-verification-skill` | Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for… |
 | `create-verification-skill` | Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for… |
-| `design-an-interface` | Generate multiple radically different interface designs for a module using parallel sub-agents. Use when user wants to design an API, explore interface options, compare module shapes, or… |
 | `diagnosing-bugs` | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow. |
 | `domain-modeling` | Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR. |
-| `edit-article` | Edit and improve articles by restructuring sections, improving clarity, and tightening prose. Use when user wants to edit, revise, or improve an article draft. |
 | `figure-it-out` | Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a… |
 | `git-guardrails-claude-code` | Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git… |
 | `grill-me` | A relentless interview to sharpen a plan or design. |
@@ -158,7 +155,6 @@ ssh server-name 'cd ~/.pi-list && bash sync.sh bootstrap'
 | `make-bot-ui` | Use when building a custom UI (page, dashboard, buttons) that should wake a Grok Bot over a webhook, when the user must provide a webhook sender key, or when exposing that UI on Tailscale. |
 | `migrate-to-shoehorn` | Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data. |
 | `no-comments` | Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints. |
-| `obsidian-vault` | Search, create, and manage notes in the Obsidian vault with wikilinks and index notes. Use when user wants to find, create, or organize notes in Obsidian. |
 | `poteto-help` | Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question. |
 | `poteto-mode` | poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style. |
 | `pr` | Use when writing a PR body. |
@@ -187,12 +183,9 @@ ssh server-name 'cd ~/.pi-list && bash sync.sh bootstrap'
 | `principle-test-behavior-not-implementation` | Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change. |
 | `principle-type-system-discipline` | Apply when designing types, reviewing a function signature, or writing code in any statically-typed language. Make illegal states unrepresentable, brand semantic primitives, parse external… |
 | `prototype` | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. |
-| `qa` | Interactive QA session where user reports bugs or issues conversationally, and the agent files GitHub issues. Explores the codebase in the background for context and domain language. Use… |
 | `recall` | Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use… |
 | `reflect` | Spawn three parallel review subagents over the active transcript, surface learnings, and route each to a concrete edit on an existing skill. Use when the user says reflect. |
-| `request-refactor-plan` | Create a detailed refactor plan with tiny commits via user interview, then file it as a GitHub issue. Use when user wants to plan a refactor, create a refactoring RFC, or break a refactor… |
 | `research` | Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or… |
-| `resolving-merge-conflicts` | Use when you need to resolve an in-progress git merge/rebase conflict. |
 | `retro` | Conduct a retrospective on a coding session. |
 | `scaffold-exercises` | Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new… |
 | `setup-matt-pocock-skills` | Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills. |
@@ -212,7 +205,6 @@ ssh server-name 'cd ~/.pi-list && bash sync.sh bootstrap'
 | `to-tickets` | Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per… |
 | `triage` | Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs. |
 | `typescript-best-practices` | TypeScript best practices. Use when reading or editing any .ts or .tsx file. |
-| `ubiquitous-language` | Extract a DDD-style ubiquitous language glossary from the current conversation, flagging ambiguities and proposing canonical terms. Saves to UBIQUITOUS_LANGUAGE.md. Use when user wants to… |
 | `unslop` | Cut AI tells from any writing. |
 | `wait-what` | Stop. That last message did not land: re-pitch it. |
 | `wayfinder` | Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination… |
@@ -221,7 +213,6 @@ ssh server-name 'cd ~/.pi-list && bash sync.sh bootstrap'
 | `writing-beats` | Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it. |
 | `writing-for-agents` | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. |
 | `writing-fragments` | Writing, explore: mine raw fragments, no structure yet. |
-| `writing-great-skills` | Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable. |
 | `writing-shape` | Writing, exploit: shape raw material into an article, paragraph by paragraph. |
 
 </details>
