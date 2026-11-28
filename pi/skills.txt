@@ -6,6 +6,7 @@ batch-grill-me
 benchmark-checklist
 blast-radius
 bro
+chief-of-staff
 claude-handoff
 code-review
 codebase-design
@@ -25,6 +26,7 @@ handoff
 how
 humanizer
 implement
+implement-spec
 improve-codebase-architecture
 in-your-own-words
 interrogate
@@ -66,6 +68,7 @@ no-comments
 obsidian-vault
 poteto-help
 poteto-mode
+pr
 principle-attack-the-premise
 principle-boundary-discipline
 principle-build-the-lever
@@ -97,6 +100,7 @@ reflect
 request-refactor-plan
 research
 resolving-merge-conflicts
+retro
 scaffold-exercises
 setup-matt-pocock-skills
 setup-pre-commit
@@ -104,6 +108,7 @@ setup-pstack
 setup-ts-deep-modules
 sharpen
 show-me-your-work
+software-factory
 statechart
 swarm
 tdd
@@ -116,10 +121,12 @@ triage
 typescript-best-practices
 ubiquitous-language
 unslop
+wait-what
 wayfinder
 why
 wizard
 writing-beats
+writing-for-agents
 writing-fragments
 writing-great-skills
 writing-shape
