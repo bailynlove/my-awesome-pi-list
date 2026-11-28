@@ -42,12 +42,12 @@
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:pi-copy-message\",\"scope\":\"user\"}": "4.0.16",
-    "{\"source\":\"npm:pi-tidy\",\"scope\":\"user\"}": "0.11.1",
-    "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.4",
-    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.63.9",
+    "{\"source\":\"npm:pi-tidy\",\"scope\":\"user\"}": "0.12.0",
+    "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.8",
+    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.64.1",
     "{\"source\":\"npm:pi-sessions\",\"scope\":\"user\"}": "0.24.0",
-    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.69.4",
-    "{\"source\":\"npm:@narumitw/pi-firecrawl\",\"scope\":\"user\"}": "0.51.2"
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.70.1",
+    "{\"source\":\"npm:@narumitw/pi-firecrawl\",\"scope\":\"user\"}": "0.51.3"
   },
   "sessions": {
     "autoTitle": {
