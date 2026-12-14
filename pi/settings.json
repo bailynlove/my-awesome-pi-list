@@ -36,7 +36,8 @@
     "openai-codex/gpt-6.1-sol": "high",
     "aliyun-maas/kimi-k3.1-pro": "max",
     "aliyun-maas/deepseek-v4.1-flash-1017": "max",
-    "openai-codex/gpt-6.2-sol": "high"
+    "openai-codex/gpt-6.2-sol": "high",
+    "openai-codex/gpt-6.3-astra": "high"
   },
   "defaultProjectTrust": "always",
   "extensionChangelogVersions": {
