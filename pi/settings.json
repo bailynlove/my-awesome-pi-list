@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "theme": "light",
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4.1-flash",
@@ -42,14 +42,14 @@
   "defaultProjectTrust": "always",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
     "{\"source\":\"npm:pi-copy-message\",\"scope\":\"user\"}": "4.0.19",
-    "{\"source\":\"npm:pi-tidy\",\"scope\":\"user\"}": "0.13.2",
-    "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.55.12",
-    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.65.0",
-    "{\"source\":\"npm:pi-sessions\",\"scope\":\"user\"}": "0.25.0",
-    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.71.0",
-    "{\"source\":\"npm:@narumitw/pi-firecrawl\",\"scope\":\"user\"}": "0.52.0"
+    "{\"source\":\"npm:pi-tidy\",\"scope\":\"user\"}": "0.14.2",
+    "{\"source\":\"npm:@narumitw/pi-goal\",\"scope\":\"user\"}": "0.58.3",
+    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.68.0",
+    "{\"source\":\"npm:pi-sessions\",\"scope\":\"user\"}": "0.25.1",
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.71.4",
+    "{\"source\":\"npm:@narumitw/pi-firecrawl\",\"scope\":\"user\"}": "0.52.4"
   },
   "sessions": {
     "autoTitle": {
