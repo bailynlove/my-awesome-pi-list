@@ -168,7 +168,6 @@ function drainPosts(): void {
       if (next.final) {
         if (next.attempts >= 3) {
           postQueue.finalPosts.shift()
-          console.warn('[orca-pi-status] hook delivery failed after retries:', next.hookEventName)
           return
         }
         postQueue.finalRetryTimer = setTimeout(() => {
@@ -183,10 +182,7 @@ function drainPosts(): void {
       const mustRetryOrdered = next.fromOrdered === true && ((ordered.length === 0 && !postQueue.pendingPost && next.revision === postQueue.postRevision) || CRITICAL_ORDERED_EVENTS.has(next.hookEventName))
       if (!mustRetryOrdered && next.revision !== postQueue.postRevision) return
       if (next.fromOrdered && !mustRetryOrdered) return
-      if (next.attempts >= 3) {
-        console.warn('[orca-pi-status] hook delivery failed after retries:', next.hookEventName)
-        return
-      }
+      if (next.attempts >= 3) return
       const delay = 250 * 2 ** next.attempts++
       cancelPostRetry()
       if (next.fromOrdered) {
@@ -269,7 +265,7 @@ function updateModelMetadata(source: unknown): void {
 type SubagentDetail = { agentType?: string; description?: string; startedAt: number; workflow?: boolean; parent?: string; registration?: object; exitDeadline?: number; nativePublished?: boolean }
 type NativeChatWindow = { rows: string[]; ids: Set<string>; sizes: number[]; tail?: string; remaining?: SetIterator<string> }
 type SubagentRoster = { active: Set<string>; shutdownOwner?: SubagentRoster["onEvent"]; detachFallback?: () => void; nativeCandidates?: Set<string>; nativeLive?: Set<string>; nativeWindow?: NativeChatWindow | null; nativePublishedText?: string; nativeDirty?: boolean; exited?: Set<string>; details?: Map<string, SubagentDetail>; waiting: boolean; ownsPane?: boolean; runGeneration?: number; endedRunGeneration?: number; completionPostedGeneration?: number; parked?: Map<string, Map<string, SubagentDetail>>; onEvent?: (event: unknown, forcedStatus?: string) => void; listener?: (event: unknown) => void; onRunnerExit?: (event: unknown) => void; runnerExitListener?: (event: unknown) => void; runnerExitCheck?: ReturnType<typeof setTimeout> | null; onRunnerExitSettled?: () => void; heldTurnRepostCheck?: ReturnType<typeof setTimeout> | null; lastChildEventAt?: number }
-const HOOK_BODY_BUDGET_BYTES = 500000
+const HOOK_BODY_BUDGET_BYTES = 655360
 const SUBAGENTS_FIELD_BYTES = Buffer.byteLength(',"subagents":[]')
 const NATIVE_CHAT_ROSTER_MAX_BYTES = 262144
 const NATIVE_CHAT_ROSTER_MAX_ENTRIES = 256
