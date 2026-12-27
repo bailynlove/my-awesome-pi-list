@@ -1,8 +1,8 @@
 {
   "lastChangelogVersion": "1.10.0",
   "theme": "light",
-  "defaultProvider": "opencode-go",
-  "defaultModel": "deepseek-v4.1-flash",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6.3-astra",
   "defaultThinkingLevel": "medium",
   "packages": [
     "npm:pi-copy-all",
@@ -37,7 +37,8 @@
     "aliyun-maas/kimi-k3.1-pro": "max",
     "aliyun-maas/deepseek-v4.1-flash-1017": "max",
     "openai-codex/gpt-6.2-sol": "high",
-    "openai-codex/gpt-6.3-astra": "high"
+    "openai-codex/gpt-6.3-astra": "xhigh",
+    "deepseek/deepseek-flash": "max"
   },
   "defaultProjectTrust": "always",
   "extensionChangelogVersions": {
