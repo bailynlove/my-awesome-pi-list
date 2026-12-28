@@ -8,14 +8,12 @@
     "npm:pi-copy-all",
     "npm:pi-subagents",
     "npm:pi-web-access",
-    "npm:@heyhuynhgiabuu/pi-diff",
     "npm:@narumitw/pi-firecrawl",
     "npm:@ian-pascoe/pi-tps-tracker",
     "npm:pi-copy-message",
     "npm:pi-markdown-preview",
     "npm:@narumitw/pi-goal",
     "npm:billion-context",
-    "git:github.com/DietrichGebert/ponytail",
     "npm:@narumitw/pi-btw",
     "npm:pi-code-copy",
     "npm:@moguw/pi-session-migrate",
@@ -25,6 +23,23 @@
   ],
   "extensions": [
     "-builtin:mcp"
+  ],
+  "skills": [
+    "!skills/{code-review,feishu-pdf-qa,find-skills,graphify,hallmark,lark-minutes,lark-note,lark-vc,lark-vc-agent,pi-agent,research}/SKILL.md",
+    "!skills/{13c-metabolic-flux,adaptyv,aeon,alphagenome,analytical-method-validation,anndata,arbor,arboreto,astropy,autoskill,benchling-integration}/SKILL.md",
+    "!skills/{bids,biopython,bioservices,bulk-rnaseq,cantera,cellprofiler,cellxgene-census,cirq,clinical-decision-support,clinical-reports,cobrapy}/SKILL.md",
+    "!skills/{consciousness-council,dask,datalad,datamol,deepchem,deepspot-m,deeptools,depmap,dhdna-profiler,diffdock,dnanexus-integration}/SKILL.md",
+    "!skills/{esm,etetoolkit,exa-search,fictiv,flowio,flowkit,fluidsim,folklore-variant-evidence,generate-image,geniml,genomic-coordinates}/SKILL.md",
+    "!skills/{genomic-intelligence,geomaster,geopandas,gget,ginkgo-cloud-lab,glycoengineering,gtars,histolab,hugging-science,hypogenic,imaging-data-commons}/SKILL.md",
+    "!skills/{infographics,iso-standards-readiness,lab-hardware-cad,labarchive-integration,lamindb,latchbio-integration,mageck,marine-carbonate-chemistry,market-research-reports,matchms,matlab}/SKILL.md",
+    "!skills/{matplotlib,medchem,modal,molecular-dynamics,molfeat,ncats-arax,networkx,neurokit2,neuropixels-analysis,nextflow,nmrglue}/SKILL.md",
+    "!skills/{nwb-conversion,omero-integration,onekgpd,ontology-term-resolution,open-notebook,openpiv,opentrons-integration,optimize-for-gpu,pacsomatic,paperclip,paperzilla}/SKILL.md",
+    "!skills/{parallel-web,pathml,pathogen-variant-surveillance,pathway-enrichment,pennylane,phylogenetics,pkpd-modeling,polars,polars-bio,pptx-posters,primekg}/SKILL.md",
+    "!skills/{primer-design,protocolsio-integration,pufferlib,pybamm,pycalphad,pydeseq2,pydicom,pyhealth,pylabrobot,pymatgen,pymc}/SKILL.md",
+    "!skills/{pymoo,pyopenms,pysam,pytdc,pytorch-lightning,qiime2-amplicon,qiskit,qutip,rdkit,relion,relsa-severity-assessment}/SKILL.md",
+    "!skills/{research-lookup,rowan,scanpy,scholar-evaluation,scientific-brainstorming,scientific-schematics,scikit-bio,scikit-learn,scikit-survival,scvelo,scvi-tools}/SKILL.md",
+    "!skills/{seaborn,shap,simpy,stable-baselines3,statsmodels,tamarind,tellurium,tiledbvcf,timesfm-forecasting,torch-geometric,torchdrug}/SKILL.md",
+    "!skills/{transformers,treatment-plans,umap-learn,usfiscaldata,vaex,waypoint-bio,what-if-oracle,zarr-python}/SKILL.md"
   ],
   "defaultTools": [
     "+codemode"
